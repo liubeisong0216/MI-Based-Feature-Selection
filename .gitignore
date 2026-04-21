@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# virtual env
+.venv/
+venv/
+
+# outputs
+outputs/
+
+# data
+data/
+
+# papers
+paper/
+
